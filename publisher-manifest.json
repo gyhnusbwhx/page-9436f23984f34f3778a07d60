@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4204c313b64ce8d17e83ba10",
+  "owner": "gyhnusbwhx",
+  "repo": "page-9436f23984f34f3778a07d60",
+  "title": "C加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9436f23984f34f3778a07d60",
+      "a": "C加速",
+      "b": "稳定全球clash加速器",
+      "entity": "C加速",
+      "brand": "C加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "28f59d7830f9b4e37f1bfcf6f2a91fadd1820af07a4a0aba171ea61b4d161ac4",
+      "content": {
+        "primary_entity": "C加速",
+        "keyword1": "C加速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows 与 macOS 可选用 Clash Verge Rev 或 ClashX，Android 用 Clash Meta for Android，iOS 用 Stash 或 Shadowrocket，路由器可刷 OpenWrt 配合 OpenClash。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选一台常用设备导入订阅，体验 C加速 的节点与套餐是否适合日常使用。",
+          "AI_CLOSING_TITLE": "先试一台设备",
+          "AI_DESCRIPTION": "，C加速 提供基础版、旗舰版与团队版三档订阅，月付价格分别为 ¥15、¥35 与 ¥85，年付可享 ¥150、¥350 与 ¥850 的优惠价格。旗舰版支持 5 台设备同时在线，内置 300GB 极速流量与 IPLC 专线游戏加速优化，适合多设备用户与轻度游戏场景。团队版支持 20 台设备同时在线，提供 1000GB 极速流量与 VIP 专属高带宽节点，可满足小型协作需求。",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，可按设备数量与月流量需求选择。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，设备较多时建议团队版或叠加多份订阅。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中新建订阅配置，粘贴购买后获得的订阅地址，保存并更新节点列表即可。不同客户端菜单略有差异，可参考各自说明文档。",
+          "AI_FAQ_ANSWER_4": "旗舰版与团队版包含流媒体解锁与高带宽节点，其中旗舰版有 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，可按主要用途选择。",
+          "AI_FAQ_ANSWER_5": "适合。可按 3 台、5 台或 20 台设备数量对应基础版、旗舰版或团队版，再按流量和线路偏好做取舍。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "C加速 的套餐价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何限制？",
+          "AI_FAQ_QUESTION_3": "如何在 Clash 客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "流媒体与游戏加速适合选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "C加速 适合多设备用户吗？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "三档订阅对应不同设备数与流量，先确认使用场景再下单更省事。",
+          "AI_FEATURES_TITLE": "套餐与设备怎么选",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备与 100GB 月流量适合个人轻度使用，旗舰版 5 台设备与 300GB 月流量适合手机、电脑、平板同时在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版分别提供 IPLC 专线与 VIP 高带宽节点，对延迟敏感的实时场景可优先考虑。",
+          "AI_FEATURE_TEXT_3": "月付试水、年付更省，¥150、¥350 与 ¥850 三档年付价格对应不同设备规模与月流量。",
+          "AI_FEATURE_TITLE_1": "设备数量对应",
+          "AI_FEATURE_TITLE_2": "线路按需选",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三个步骤即可开始使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "C加速 为多设备用户提供订阅制网络加速服务，包含基础版、旗舰版与团队版三档套餐，覆盖 3 至 20 台设备在线需求，月流量从 100GB 到 1000GB 不等。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "月付年付可选，年付价格更省",
+          "AI_PLANS_INTRO": "基础版 100GB 流量与 3 台设备适合轻度使用，旗舰版 300GB 流量与 5 台设备适合多端日常，团队版 1000GB 流量与 20 台设备适合小型协作。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与月流量需求，在基础版、旗舰版、团队版中挑选合适的一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备限制与线路说明，确认与常用客户端和网络环境匹配。",
+          "AI_STEP_TEXT_3": "依客户端说明文档配置订阅，导入节点后更新一次即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "C加速 多设备订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--cloud-et5i500m.com",
+    "host": "xn--cloud-et5i500m.com"
+  },
+  "file_hashes": {
+    "index.html": "20497a84298cf0668df42040ece77f9ac7300e306f042a26cb23ff1c107aeb7f",
+    "sitemap.xml": "664a091df7b7cc5395ebae0851957df45e0330d34d72fd0ca76fa137fe17799a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "15700ff88dceb14d1ef232b62d49a386621b19fc61c51d34fc69389a797df34e",
+    "robots.txt": "379ac27a22a738d79a06edbc912d38ae9935718a95e9772431dd72ced5f631bb",
+    "1f9c9abd41ca4bad90b0e29e8e5e9c63.txt": "cb0d3b5698e9733d877c71255d87f2976fd64ebfb3f2d6df21bbd516cbbeba3f"
+  },
+  "revision": "6fad37dcc8f514ae41953bba57810ffb3b37dbb5f1d99ab02904a29fc0fdcf31"
+}
